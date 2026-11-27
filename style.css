@@ -1,0 +1,486 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: #ffffff;
+    line-height: 1.5;
+}
+
+.container{
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* кнопки */
+.blue-btn {
+    background-color: #0063e5;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 14px 32px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: var(--font5);
+
+}
+
+.blue-btn:hover {
+    background-color: #0052c2;
+}
+
+/* ===== ВЕРХ ===== */
+.top {
+    background-image: url(img/Background.jpg);
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    padding: 80px 20px 60px;
+    text-align: center;
+    min-height: 500px;
+}
+
+.top-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.logo-img {
+    height: 40px;
+}
+
+.buttons {
+    margin-bottom: 25px;
+}
+
+.buttons .blue-btn {
+    margin: 0 10px;
+}
+
+.text1 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.text2 {
+    font-size: 13px;
+    color: #aaaaaa;
+    margin-bottom: 25px;
+}
+
+.brands {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.brand-img {
+    height: 20px;
+}
+
+.brands span {
+    color: #888;
+    font-size: 14px;
+}
+
+.link {
+    color: #ffffff;
+    font-size: 14px;
+    font-family: var(--font5);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0.01em;
+    text-align: center;
+    color: #fff;
+    text-decoration: none;
+}
+
+.link:hover {
+    color: #0063e5;
+}
+
+/* ===== ФИЛЬМЫ ===== */
+.movies {
+    padding: 30px 40px;
+    background-color: #0a0a0a;
+}
+
+.tabs {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.tab {
+    background: none;
+    border: none;
+    color: #888;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 15px;
+    padding-bottom: 8px;
+}
+
+.tab.active {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    justify-content: center;
+}
+
+.poster {
+    width: 280px;
+    height: 160px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #1a1a1a;
+}
+
+.poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+.banner__img {
+  display: block;     
+  margin: 0 auto;      
+  max-width: 100%;     
+  height: auto;
+}
+
+.plans {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #0a0a0a;
+}
+
+.plans h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.switch {
+    display: inline-block;
+    background-color: #1a1a1a;
+    border-radius: 25px;
+    padding: 4px;
+    margin: 25px 0 40px;
+}
+
+.switch-btn {
+    background: none;
+    border: none;
+    color: #888;
+    padding: 10px 24px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.switch-btn.active {
+    background-color: #0063e5;
+    color: #ffffff;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: #161616;
+    border: 1px solid #2a2a2a;
+    border-radius: 8px;
+    padding: 28px 24px;
+    width: 300px;
+    text-align: left;
+}
+
+.small-logos {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.small-logos img {
+    height: 22px;
+}
+
+.card h2 {
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+
+.gray {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.card ul {
+    list-style: none;
+    margin-bottom: 20px;
+    min-height: 90px;
+}
+
+.card ul li {
+    padding-left: 22px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #cccccc;
+    position: relative;
+}
+
+.card ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #1ce783;
+    font-weight: bold;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.price span {
+    font-size: 16px;
+    font-weight: normal;
+    color: #aaaaaa;
+}
+
+.card .blue-btn {
+    width: 100%;
+}
+
+/* ===== WATCH ===== */
+.watch {
+    padding: 60px 40px;
+    background-color: #0f0f0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.left {
+    width: 480px;
+}
+
+.big-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.right {
+    width: 420px;
+}
+
+.right h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.right ul {
+    list-style: none;
+}
+
+.right ul li {
+    padding-left: 18px;
+    margin-bottom: 16px;
+    font-size: 15px;
+    color: #cccccc;
+    position: relative;
+}
+
+.right ul li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #0063e5;
+    font-size: 18px;
+}
+
+/* ===== БАННЕР ===== */
+.banner {
+    background: linear-gradient(90deg, #1a3a5c, #0a1a2a);
+    padding: 40px 40px;
+    text-align: center;
+}
+
+.banner-left {
+    margin-bottom: 20px;
+}
+
+.mini-posters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.mini-posters img {
+    width: 140px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.banner-right {
+    margin-bottom: 15px;
+}
+
+.banner-right p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.banner-title {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+/* ===== УСТРОЙСТВА ===== */
+.devices {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #0a0a0a;
+}
+
+.devices h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.four {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.one {
+    width: 180px;
+}
+
+.icon {
+    height: 50px;
+    margin: 0 auto 15px;
+}
+
+.one h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.one ul {
+    list-style: none;
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+.one ul li {
+    margin-bottom: 6px;
+}
+
+/* ===== FAQ ===== */
+.faq {
+    padding: 60px 20px;
+    background-color: #0f0f0f;
+}
+
+.faq h2 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.q {
+    max-width: 900px;
+    margin: 0 auto 10px;
+    background-color: #1a1a1a;
+    border-radius: 4px;
+}
+
+.q-btn {
+    width: 100%;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 16px;
+    text-align: left;
+    padding: 18px 20px;
+    cursor: pointer;
+}
+
+.q-btn::after {
+    content: "+";
+    float: right;
+    color: #aaaaaa;
+    font-size: 20px;
+}
+
+/* ===== FOOTER ===== */
+.bottom {
+    background-color: #000000;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-logo {
+    height: 35px;
+    margin: 0 auto 25px;
+}
+
+.links {
+    margin-bottom: 15px;
+}
+
+.links a {
+    color: #aaaaaa;
+    font-size: 13px;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.links a:hover {
+    color: #ffffff;
+}
